@@ -1,6 +1,7 @@
 
-
 testing Wiki Page
+Edit mode: Markdown
+
 # Header1
 ## Header2
 ### Header3
@@ -22,3 +23,11 @@ _italic_
 code
     indent 4 spaces
 `
+
+***Horizontal Rule***
+
+[Python](http://www.python.org/)
+
+![python-logo](http://www.python.org/images/python-logo.gif)
+
+![mygravatar](https://0.gravatar.com/avatar/890425dd0a3759af43370e468b4b3d96?d=https%3A%2F%2Fidenticons.github.com%2F6ac6f7c81a513b486885c15c8ee3b273.png&r=x&s=440)
